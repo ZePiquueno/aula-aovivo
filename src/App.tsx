@@ -20,7 +20,7 @@ export default function App() {
             {/* Author Badge */}
             <div className="flex items-center gap-3 mb-8">
               <img 
-                src="https://i.ibb.co/FqDSCHWq/dgg.webp" 
+                src="/image/perfil.webp" 
                 alt="Dra. Polyana Felinos" 
                 className="w-12 h-12 rounded-full border border-white/10 object-cover"
               />
@@ -74,7 +74,7 @@ export default function App() {
             <div className="relative z-10 w-full max-w-md mx-auto">
               <div className="absolute inset-0 bg-gradient-to-t from-[#09090B] via-transparent to-transparent z-20 h-full w-full bottom-0"></div>
               <img 
-                src="https://i.ibb.co/ZR87KM3n/asd.webp" 
+                src="/image/hero.webp" 
                 alt="Dra. Polyana Felinos" 
                 className="w-full h-auto object-cover rounded-2xl relative z-10 [mask-image:linear-gradient(to_bottom,black_70%,transparent_100%)]"
               />
