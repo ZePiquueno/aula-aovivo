@@ -1,5 +1,18 @@
 import { ArrowRight, CheckCircle2, Lock, Stethoscope, PawPrint, HeartPulse, Syringe } from 'lucide-react';
 
+// Declaração do fbq global para evitar erro de TypeScript
+declare global {
+  interface Window {
+    fbq: (...args: unknown[]) => void;
+  }
+}
+
+function trackLeadEvent() {
+  if (typeof window !== 'undefined' && typeof window.fbq === 'function') {
+    window.fbq('track', 'Lead');
+  }
+}
+
 
 
 export default function App() {
@@ -106,6 +119,7 @@ export default function App() {
               rel="noopener noreferrer"
               className="btn-gold anim-pulse-glow group w-full sm:w-auto text-lg px-8 py-4 flex items-center justify-center gap-3 no-underline"
               style={{ display: 'flex' }}
+              onClick={trackLeadEvent}
             >
               <PawPrint className="w-5 h-5 text-white/90 group-hover:scale-110 transition-transform duration-200" />
               <span>Entrar no Grupo VIP agora</span>
